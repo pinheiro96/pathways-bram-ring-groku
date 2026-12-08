@@ -1,0 +1,933 @@
+=================== results-published/check.txt (713 bytes) ===================
+BIP FORS(10,13) h=45       : 130.238
+A  FORS(10,13)+15 h=40     : 128.181
+B  PORS(10,2^14*10)+4 h=40 : 128.399
+fixed FORS(8,14)+14 h=45   : 128.424
+fixed PORS(10,12)+5 h=45   : 128.346
+any-v PORS(11,12)+5 h=42   : 128.549
+C  BGS h=40 cover bits 128.035 counter-exhaustion bits 140152.3 fts {'size': 868, 'sg': 419048, 'sv': 301}
+fixed BGS h=45 cover bits 128.014 counter-exhaustion bits 12985.7 fts {'size': 724, 'sg': 807974, 'sv': 251}
+any-v BGS h=36 cover bits 128.012 counter-exhaustion bits 105048.5 fts {'size': 1076, 'sg': 592789, 'sv': 366}
+repo P+FP 4608 2863781 1162 mmax 108 | mine 4608 2863777 1162
+A size 4833
+B size 4529
+C size 3397
+A grind C: msg 229376 wots 65140  B grind tries 2^16.78 -> 787737
+
+=================== results-published/chk_win.txt (956 bytes) ===================
+m=2029 D=43 c=4 g=4 E=7 h=37 nmax=1: bits before retry 118.25  curve {1: 123.5, 2: 122.3, 4: 120.7, 8: 118.7, 12: 117.1, 16: 115.7, 24: 113.4, 32: 111.4}  (0s)
+m=2029 D=43 c=4 g=4 E=7 h=37 nmax=2: bits before retry 111.66  curve {1: 123.5, 2: 120.3, 4: 116.9, 8: 113.0, 12: 110.2, 16: 108.0, 24: 104.6, 32: 101.8}  (0s)
+m=2029 D=43 c=4 g=4 E=7 h=37 nmax=3: bits before retry 111.45  curve {1: 123.5, 2: 120.3, 4: 116.9, 8: 112.8, 12: 110.0, 16: 107.8, 24: 104.2, 32: 101.3}  (1s)
+m=1019 D=43 c=4 g=4 E=7 h=38 nmax=1: bits before retry 118.09  curve {1: 122.5, 2: 121.0, 4: 118.9, 8: 116.0, 12: 113.6, 16: 111.6, 24: 108.1, 32: 105.1}  (0s)
+m=1019 D=43 c=4 g=4 E=7 h=38 nmax=2: bits before retry 111.03  curve {1: 122.5, 2: 118.0, 4: 113.6, 8: 108.5, 12: 104.9, 16: 102.1, 24: 97.6, 32: 94.0}  (0s)
+m=1019 D=43 c=4 g=4 E=7 h=38 nmax=3: bits before retry 110.79  curve {1: 122.5, 2: 118.0, 4: 113.5, 8: 108.3, 12: 104.6, 16: 101.7, 24: 97.0, 32: 93.3}  (1s)
+
+=================== results-published/chk_win2.txt (443 bytes) ===================
+nmax=2: bits before retry 110.69 {1: 132.4, 2: 125.5, 4: 121.7, 8: 117.4, 12: 114.4, 16: 112.0, 24: 108.2, 32: 105.2} (0s)
+nmax=3: bits before retry 110.21 {1: 132.4, 2: 125.5, 4: 121.6, 8: 117.1, 12: 114.1, 16: 111.6, 24: 107.7, 32: 104.6} (3s)
+retry bits needed (nmax=3, 0.5 margin): 18.29  tries 320000
+ring build 975948  hypertree sign 1883422  total sign 3179377 1.862  verify 1567 0.993
+size by hand 3093  tree part 2208  bottom key 884
+
+=================== results-published/chk_win3.txt (433 bytes) ===================
+nmax=2: bits before retry 112.38 {1: 129.9, 2: 119.0, 4: 114.7, 8: 109.9, 12: 106.6, 16: 104.0, 24: 99.9, 32: 96.7} (1s)
+nmax=3: bits before retry 112.16 {1: 129.9, 2: 119.0, 4: 114.6, 8: 109.6, 12: 106.3, 16: 103.6, 24: 99.5, 32: 96.2} (25s)
+retry bits (nmax=3, 1.0 margin): 16.84  tries 117206
+ring build 572177  hypertree sign 2710813  total sign 3400203 1.992  verify 1573 0.997
+size by hand 3061  tree part 2240  bottom key 820
+
+=================== results-published/codes.txt (1710 bytes) ===================
+ g  c  E | bits/val  N bits | 2 sigs keep (bits)  net/step | 3 sigs | one sibling freed x
+ 6  4 12 |   1.80   10.77 |   7.33  +0.22 |   8.84 |   24.5
+ 6  4  9 |   1.71   10.28 |   6.48  +0.08 |   8.02 |   22.0
+ 6  4  6 |   1.46    8.73 |   4.91  -0.18 |   6.34 |   14.0
+ 6  4  4 |   1.16    6.98 |   3.52  -0.41 |   4.76 |    8.0
+ 6  3  6 |   1.40    8.39 |   4.94  -0.18 |   6.32 |   10.6
+ 6  2  6 |   1.19    7.14 |   4.77  -0.20 |   5.89 |    6.0
+ 6  2  4 |   1.08    6.49 |   3.66  -0.39 |   4.82 |    5.3
+ 6  2  3 |   0.94    5.64 |   2.83  -0.53 |   3.89 |    4.3
+ 6  1  3 |   0.72    4.32 |   2.86  -0.52 |   3.70 |    2.5
+ 6  1  2 |   0.65    3.91 |   2.04  -0.66 |   2.83 |    2.3
+ 8  2  6 |   1.20    9.61 |   5.84  -0.27 |   7.47 |    8.2
+ 8  2  4 |   1.01    8.06 |   4.16  -0.48 |   5.61 |    6.3
+ 8  1  4 |   0.77    6.13 |   4.16  -0.48 |   5.30 |    3.0
+ 8  1  3 |   0.73    5.81 |   3.35  -0.58 |   4.50 |    2.8
+ 8  3  6 |   1.31   10.48 |   5.80  -0.28 |   7.58 |   14.0
+12  1  4 |   0.75    8.95 |   4.98  -0.58 |   6.70 |    3.6
+12  2  6 |   1.08   12.98 |   6.94  -0.42 |   9.21 |   10.9
+12  1  6 |   0.82    9.85 |   6.82  -0.43 |   8.54 |    4.1
+ 4  2  3 |   1.00    4.00 |   2.28  -0.43 |   2.98 |    3.4
+ 4  4  4 |   1.28    5.13 |   2.76  -0.31 |   3.65 |    6.1
+ 8  4  6 |   1.34   10.69 |   5.72  -0.29 |   7.53 |   19.1
+12  4  6 |   1.13   13.58 |   6.72  -0.44 |   9.06 |   25.5
+16  1  5 |   0.76   12.09 |   6.61  -0.59 |   8.89 |    4.4
+16  2  6 |   0.96   15.33 |   7.54  -0.53 |  10.26 |   12.9
+24  1  6 |   0.71   17.04 |   8.60  -0.64 |  11.73 |    5.5
+48  1 10 |   0.68   32.61 |  15.76  -0.67 |  21.45 |    9.0
+48  1 14 |   0.81   38.81 |  21.67  -0.55 |  28.70 |   10.7
+
+=================== results-published/compare_bgs.txt (327 bytes) ===================
+## BGS-CC (58 values): build+search 576504  first-use 150.01
+  q=1:150.0  q=2:129.0  q=3:123.2  q=4:119.2  q=6:113.5  q=8:109.4  q=10:106.1  q=12:103.5  q=14:101.2  q=16:99.2  q=20:95.7  q=24:92.9  q=28:90.4
+  combined before retries, h=40: 122.48
+  combined before retries, h=38: 111.15
+  combined before retries, h=36: 95.60
+
+=================== results-published/conv.txt (453 bytes) ===================
+q=12 pi=0.6 alpha=None: bits 108.91 halves 108.48/109.53 top0.1% 0.97 (84s)
+q=12 pi=0.8 alpha=0.2: bits 111.05 halves 111.59/110.66 top0.1% 0.99 (82s)
+q=12 pi=0.45 alpha=0.3: bits 106.40 halves 105.50/109.28 top0.1% 0.99 (74s)
+q=24 pi=0.6 alpha=None: bits 105.61 halves 106.47/105.08 top0.1% 0.99 (72s)
+q=24 pi=0.8 alpha=0.2: bits 112.55 halves 114.50/111.76 top0.1% 1.00 (78s)
+q=24 pi=0.45 alpha=0.3: bits 100.53 halves 99.69/102.79 top0.1% 0.99 (74s)
+
+=================== results-published/envelope.txt (2052 bytes) ===================
+## validation instance: m=509 D=11 c=4 g=6 E=6  N=426 (8.73 bits)
+   block costs in bits (14.7s to tabulate):  alone, exact match 14.7   pair stays 15.8   pair, one leaves 9.3   join, per unit of q/2m 11.9
+   q=   2  quick   35.37 (0.03 ms)   count, 3 tracked   35.35   whole-route bundles only   36.46
+   q=   8  quick   30.61 (0.02 ms)   count, 3 tracked   30.26   whole-route bundles only   34.46
+   q=  24  quick   26.25 (0.02 ms)   count, 3 tracked   25.09   whole-route bundles only   32.86
+## 1x set: m=1019 D=44 c=6 g=5 E=12  N=1190 (10.22 bits)
+   block costs in bits (11.1s to tabulate):  alone, exact match 15.2   pair stays 13.5   pair, one leaves 8.2   join, per unit of q/2m 10.8
+   q=   1  quick  145.94 (0.04 ms)   count, 3 tracked  145.93   whole-route bundles only  145.94
+   q=   2  quick  129.39 (0.03 ms)   count, 3 tracked  129.50   whole-route bundles only  139.61
+   q=   4  quick  123.88 (0.03 ms)   count, 3 tracked  123.58   whole-route bundles only  137.05
+   q=   8  quick  117.73 (0.03 ms)   count, 3 tracked  116.70   whole-route bundles only  134.83
+   q=  16  quick  110.65 (0.03 ms)   count, 3 tracked  108.36   whole-route bundles only  132.74
+   q=  32  quick  102.63 (0.03 ms)   count, 3 tracked   98.13   whole-route bundles only  130.69
+## 8x set: m=16381 D=44 c=4 g=5 E=8  N=320 (8.32 bits)
+   block costs in bits (7.1s to tabulate):  alone, exact match 13.3   pair stays 13.1   pair, one leaves 7.7   join, per unit of q/2m 10.0
+   q=   1  quick  132.90 (0.05 ms)   count, 3 tracked  132.90   whole-route bundles only  132.90
+   q=   2  quick  130.87 (0.02 ms)   count, 3 tracked  130.87   whole-route bundles only  131.90
+   q=   8  quick  126.21 (0.02 ms)   count, 3 tracked  126.17   whole-route bundles only  129.89
+   q=  32  quick  119.96 (0.02 ms)   count, 3 tracked  119.76   whole-route bundles only  127.88
+   q= 128  quick  110.66 (0.02 ms)   count, 3 tracked  109.74   whole-route bundles only  125.84
+   q= 256  quick  104.47 (0.02 ms)   count, 3 tracked  102.60   whole-route bundles only  124.79
+
+=================== results-published/final_nums.txt (1918 bytes) ===================
+RING m=1019 D=44 c=6 g=5 E=12 h=37 ht=(37, 4, 16, 2, 225): N/block 1190 first-use 145.9
+   curve {1: 145.9, 2: 129.5, 4: 123.8, 8: 117.1, 16: 108.9, 32: 98.9, 64: 86.1, 128: 67.9}
+   bits before retry 113.60  retry bits 15.40 (43,141 tries)  ring build 323,022  tree sign 1,316,732  total sign 1,682,902 = 0.986x
+   verify 1406 = 0.891x   size 3429  tree part 2544  bottom key 884  values 55
+same set with three signatures tracked:
+RING m=1019 D=44 c=6 g=5 E=12 h=37 ht=(37, 4, 16, 2, 225): N/block 1190 first-use 145.9
+   curve {1: 145.9, 2: 129.5, 4: 123.6, 8: 116.7, 16: 108.4, 32: 98.1, 64: 85.2, 128: 67.1}
+   bits before retry 113.06  retry bits 15.94 (62,676 tries)  ring build 323,022  tree sign 1,316,732  total sign 1,702,437 = 0.997x
+   verify 1406 = 0.891x   size 3429  tree part 2544  bottom key 884  values 55
+RING m=16381 D=44 c=4 g=5 E=8 h=33 ht=(33, 3, 64, 0, 985): N/block 320 first-use 132.9
+   curve {1: 132.9, 2: 130.9, 4: 128.7, 8: 126.2, 16: 123.3, 32: 119.8, 64: 115.3, 128: 109.7}
+   bits before retry 109.57  retry bits 19.43 (707,843 tries)  ring build 3,718,486  tree sign 9,008,719  total sign 13,435,055 = 7.870x
+   verify 1570 = 0.995x   size 2561  tree part 1612  bottom key 948  values 59
+BGS 1x: fts {'size': 1060, 'sg': 340435, 'sv': 358} cover bits 128.013 retry bits 14.93
+   per-bucket curve (signatures in the same bucket) {1: 157.0, 2: 137.3, 4: 125.0, 8: 112.7, 16: 99.5, 32: 85.3}
+   per-key curve (signatures under the same bottom key) {1: 158.0, 2: 139.3, 4: 128.8, 8: 118.9, 16: 108.3, 32: 96.5, 64: 83.3}
+   total size 3605 sign 1657174 0.971 verify 1335 0.846 tree part 2544
+hypertree 1x: heights [10, 9, 9, 9] values/layer 30 attempts/layer 16285
+hypertree 8x: heights [11, 11, 11] values/layer 22 attempts/layer 105127 centre 686
+BIP {'size': 5776, 'kg': 292351, 'sg': 1707229, 'sv': 1578, 'sv_worst': 2792, 'cpb': 0.2731994459833795, 'cpb_worst': 0.48337950138504154}
+
+=================== results-published/mult.txt (1276 bytes) ===================
+p=1019: doubling (9, 1), tripling (6, 6), x5 (7, 6)
+  collision-free layers L, count of multipliers: [(2, 4), (3, 12), (4, 24), (5, 92), (6, 300), (7, 408), (8, 160), (9, 16)]
+  neighbour-free layers J, count of multipliers: [(1, 2), (2, 10), (3, 30), (4, 68), (5, 222), (6, 434), (7, 234), (8, 12), (9, 4)]
+  best by min(L, J): [(389, (9, 9)), (509, (9, 9)), (510, (9, 9)), (630, (9, 9)), (108, (9, 8)), (911, (9, 8)), (82, (8, 8)), (83, (8, 8))]
+  multipliers with the longest collision-free run: [(2, (9, 1)), (108, (9, 8)), (217, (9, 2)), (241, (9, 2)), (326, (9, 3)), (389, (9, 9)), (497, (9, 6)), (509, (9, 9)), (510, (9, 9)), (522, (9, 6)), (630, (9, 9)), (693, (9, 3))]
+p=2029: doubling (10, 1), tripling (7, 7), x5 (8, 6)
+  collision-free layers L, count of multipliers: [(2, 10), (3, 4), (4, 52), (5, 124), (6, 340), (7, 780), (8, 616), (9, 96), (10, 4)]
+  neighbour-free layers J, count of multipliers: [(1, 2), (2, 10), (3, 12), (4, 86), (5, 242), (6, 602), (7, 866), (8, 196), (9, 8), (10, 2)]
+  best by min(L, J): [(1014, (10, 10)), (1015, (10, 10)), (194, (9, 9)), (197, (9, 9)), (383, (9, 9)), (743, (9, 9)), (1286, (9, 9)), (1646, (9, 9))]
+  multipliers with the longest collision-free run: [(2, (10, 1)), (1014, (10, 10)), (1015, (10, 10)), (2027, (10, 1))]
+
+=================== results-published/ring_exact.txt (93 bytes) ===================
+states 252
+1 126.87
+2 122.64
+3 119.88
+4 117.74
+6 114.43
+8 111.85
+12 107.85
+16 104.72
+24 99.9
+
+=================== results-published/ring_is.txt (280 bytes) ===================
+toy first-use bits 27.444
+q=1: plain MC 27.444 [27.444, 27.444] | steered 27.433 [27.398, 27.469] top0.1% 0.01
+q=3: plain MC 18.316 [18.33, 18.301] | steered 18.370 [18.237, 18.517] top0.1% 0.49
+q=6: plain MC 11.781 [11.783, 11.779] | steered 11.720 [11.768, 11.673] top0.1% 0.32
+
+=================== results-published/ring_mc.txt (427 bytes) ===================
+values 58 build 246597 first-use bits 143.18 N 1751
+1 143.18 [143.18, 143.18] top1% share 0.01 median log2 count 0.0 secs 0.1
+2 138.77 [140.05, 138.11] top1% share 0.611 median log2 count 1.0 secs 0.1
+4 133.77 [133.54, 134.04] top1% share 0.702 median log2 count 2.0 secs 0.1
+10 123.97 [123.1, 126.49] top1% share 0.938 median log2 count 9.6 secs 0.2
+20 115.39 [117.1, 114.64] top1% share 0.815 median log2 count 18.8 secs 0.5
+
+=================== results-published/ring_opt_1x.txt (5946 bytes) ===================
+140 depth codes x 8 widths [509, 1019, 2029, 4093, 8179, 16381, 32749, 65371] evaluated in 33s
+h=31 [verify <= BIP] 4473 B sign 1.00x verify 1.00x ('WOTS+C', 31, 5, 16, 2, 246) ('RING', 4093, 83, 3, 4, 6, 13.76, 115.24, 209.6)
+h=31 [any verify] 4473 B sign 0.98x verify 1.06x ('WOTS+C', 31, 5, 16, 2, 225) ('RING', 4093, 83, 3, 4, 6, 13.76, 115.24, 209.6)
+h=32 [verify <= BIP] 3717 B sign 0.99x verify 0.85x ('WOTS+C', 32, 4, 16, 2, 225) ('RING', 4093, 65, 3, 6, 8, 14.79, 114.21, 177.0)
+h=32 [any verify] 3545 B sign 0.93x verify 2.35x ('WOTS+C', 32, 5, 64, 1, 654) ('RING', 4093, 69, 2, 5, 5, 15.35, 113.65, 160.4)
+h=33 [verify <= BIP] 3461 B sign 0.96x verify 0.99x ('WOTS+C', 33, 4, 32, 1, 470) ('RING', 2029, 69, 2, 5, 4, 16.55, 112.45, 156.9)
+h=33 [any verify] 3385 B sign 1.00x verify 2.54x ('WOTS+C', 33, 5, 64, 1, 654) ('RING', 2029, 59, 6, 3, 8, 16.45, 112.55, 173.4)
+h=34 [verify <= BIP] 3445 B sign 0.99x verify 0.98x ('WOTS+C', 34, 4, 32, 0, 502) ('RING', 2029, 63, 2, 4, 4, 13.08, 115.92, 142.0)
+h=34 [any verify] 3273 B sign 0.98x verify 2.49x ('WOTS+C', 34, 5, 64, 1, 654) ('RING', 2029, 51, 6, 4, 11, 16.44, 112.56, 163.5)
+h=35 [verify <= BIP] 3461 B sign 0.97x verify 0.87x ('WOTS+C', 35, 4, 16, 2, 225) ('RING', 2029, 47, 5, 4, 9, 16.85, 112.15, 143.5)
+h=35 [any verify] 3225 B sign 0.96x verify 2.42x ('WOTS+C', 35, 5, 64, 1, 654) ('RING', 2029, 47, 5, 4, 9, 16.85, 112.15, 143.5)
+h=36 [verify <= BIP] 3461 B sign 0.85x verify 0.92x ('WOTS+C', 36, 4, 16, 2, 225) ('RING', 1019, 47, 6, 4, 11, 15.57, 113.43, 150.7)
+h=36 [any verify] 3225 B sign 0.88x verify 2.47x ('WOTS+C', 36, 5, 64, 1, 654) ('RING', 1019, 47, 6, 4, 11, 15.57, 113.43, 150.7)
+h=37 [verify <= BIP] 3429 B sign 0.99x verify 0.89x ('WOTS+C', 37, 4, 16, 2, 225) ('RING', 1019, 44, 6, 5, 12, 15.47, 113.53, 145.9)
+h=37 [any verify] 3193 B sign 0.96x verify 2.44x ('WOTS+C', 37, 5, 64, 1, 654) ('RING', 1019, 44, 6, 5, 12, 15.47, 113.53, 145.9)
+h=38 [verify <= BIP] 3509 B sign 0.99x verify 0.84x ('WOTS+C', 38, 4, 16, 2, 225) ('RING', 509, 49, 4, 5, 9, 11.67, 117.33, 143.1)
+h=38 [any verify] 3241 B sign 0.94x verify 2.42x ('WOTS+C', 38, 5, 64, 1, 654) ('RING', 509, 47, 5, 4, 9, 12.43, 116.57, 141.5)
+h=39 [verify <= BIP] 3593 B sign 0.99x verify 1.00x ('WOTS+C', 39, 5, 32, 0, 564) ('RING', 2029, 41, 4, 6, 9, 14.22, 114.78, 124.0)
+h=39 [any verify] 3313 B sign 0.95x verify 9.38x ('WOTS+C', 39, 7, 256, 0, 2040) ('RING', 509, 43, 6, 4, 11, 13.4, 115.6, 137.9)
+h=40 [verify <= BIP] 3593 B sign 0.93x verify 1.00x ('WOTS+C', 40, 5, 32, 0, 564) ('RING', 1019, 41, 4, 6, 9, 15.17, 113.83, 123.0)
+h=40 [any verify] 3345 B sign 1.00x verify 9.30x ('WOTS+C', 40, 7, 256, 0, 2040) ('RING', 509, 44, 4, 5, 9, 12.65, 116.35, 129.6)
+h=41 [verify <= BIP] 3641 B sign 0.99x verify 0.98x ('WOTS+C', 41, 5, 32, 0, 564) ('RING', 509, 44, 3, 5, 7, 15.02, 113.98, 118.5)
+h=41 [any verify] 3481 B sign 0.85x verify 1.53x ('WOTS+C', 41, 5, 32, 1, 386) ('RING', 509, 39, 6, 4, 10, 15.35, 113.65, 124.9)
+h=42 [verify <= BIP] 3737 B sign 1.00x verify 0.99x ('WOTS+C', 42, 5, 32, 0, 552) ('RING', 509, 49, 2, 5, 5, 13.48, 115.52, 114.7)
+h=42 [any verify] 3497 B sign 0.95x verify 1.53x ('WOTS+C', 42, 5, 32, 1, 386) ('RING', 509, 39, 6, 5, 12, 12.41, 116.59, 129.7)
+h=43 [verify <= BIP] 3865 B sign 0.87x verify 0.99x ('WOTS+C', 43, 5, 16, 2, 225) ('RING', 1019, 35, 6, 4, 10, 17.17, 111.83, 114.2)
+h=43 [any verify] 3485 B sign 0.99x verify 2.82x ('WOTS+C', 43, 6, 64, 1, 654) ('RING', 1019, 35, 6, 4, 10, 17.17, 111.83, 114.2)
+h=44 [verify <= BIP] 3865 B sign 0.94x verify 0.98x ('WOTS+C', 44, 5, 16, 2, 225) ('RING', 1019, 34, 6, 5, 12, 17.1, 111.9, 115.5)
+h=44 [any verify] 3533 B sign 0.94x verify 2.84x ('WOTS+C', 44, 6, 64, 1, 654) ('RING', 509, 38, 6, 3, 8, 13.0, 116.0, 114.2)
+h=45 [verify <= BIP] 3881 B sign 0.90x verify 0.99x ('WOTS+C', 45, 5, 16, 2, 225) ('RING', 509, 35, 6, 4, 10, 16.06, 112.94, 113.2)
+h=45 [any verify] 3665 B sign 1.00x verify 5.72x ('WOTS+C', 45, 7, 128, 0, 1191) ('RING', 509, 38, 6, 3, 8, 11.24, 117.76, 114.2)
+h=46 [verify <= BIP] 3961 B sign 0.99x verify 0.95x ('WOTS+C', 46, 5, 16, 2, 225) ('RING', 509, 39, 4, 5, 9, 9.57, 119.43, 116.1)
+h=46 [any verify] 3797 B sign 0.96x verify 6.14x ('WOTS+C', 46, 8, 128, 1, 1128) ('RING', 509, 34, 6, 5, 12, 16.22, 112.78, 114.5)
+h=47 [verify <= BIP] 4381 B sign 0.63x verify 1.00x ('WOTS+C', 47, 6, 16, 2, 253) ('RING', 509, 34, 5, 5, 10, 16.61, 112.39, 108.4)
+h=47 [any verify] 3813 B sign 0.97x verify 6.15x ('WOTS+C', 47, 8, 128, 1, 1128) ('RING', 509, 34, 6, 5, 12, 14.19, 114.81, 114.5)
+h=48 [verify <= BIP] 4365 B sign 0.95x verify 0.99x ('WOTS+C', 48, 6, 16, 2, 260) ('RING', 1019, 31, 6, 4, 11, 18.58, 110.42, 103.5)
+h=48 [any verify] 3845 B sign 1.00x verify 6.12x ('WOTS+C', 48, 8, 128, 1, 1128) ('RING', 509, 35, 5, 6, 12, 11.96, 117.04, 114.5)
+h=49 [verify <= BIP] 4381 B sign 0.88x verify 1.00x ('WOTS+C', 49, 6, 16, 2, 260) ('RING', 1019, 31, 6, 4, 12, 17.13, 111.87, 103.8)
+h=49 [any verify] 3857 B sign 0.98x verify 3.24x ('WOTS+C', 49, 7, 64, 1, 654) ('RING', 1019, 31, 6, 4, 12, 17.13, 111.87, 103.8)
+h=50 [verify <= BIP] 4381 B sign 0.91x verify 0.99x ('WOTS+C', 50, 6, 16, 2, 260) ('RING', 509, 31, 6, 4, 11, 17.47, 111.53, 102.5)
+h=50 [any verify] 3905 B sign 0.93x verify 3.22x ('WOTS+C', 50, 7, 64, 1, 654) ('RING', 509, 34, 5, 5, 11, 10.95, 118.05, 109.6)
+BIP: 5777 B, sign 1,707,229, verify 1,578; budget 1.0x; margin 1.0 bits
+=== ring bottom key, verify <= BIP ===
+   size 3429 B  sign 0.99x  verify 0.89x (1,406 C)
+   hypertree ('WOTS+C', 37, 4, 16, 2, 225)
+   bottom key ('RING', 1019, 44, 6, 5, 12, 15.47, 113.53, 145.9)  (m, layers, chain, group, sum, retry bits, bits before retry, first-use bits)
+=== ring bottom key, any verify ===
+   size 3193 B  sign 0.96x  verify 2.44x (3,850 C)
+   hypertree ('WOTS+C', 37, 5, 64, 1, 654)
+   bottom key ('RING', 1019, 44, 6, 5, 12, 15.47, 113.53, 145.9)  (m, layers, chain, group, sum, retry bits, bits before retry, first-use bits)
+
+=================== results-published/ring_opt_2x.txt (8184 bytes) ===================
+140 depth codes x 8 widths [509, 1019, 2029, 4093, 8179, 16381, 32749, 65371] evaluated in 0s
+   3-layer h=30 [verify <= BIP] 4897 B sign 1.94x verify 0.44x ('WOTS+C', 30, 3, 4, 5, 89) ('RING', 8179, 83, 2, 4, 4, 18.57, 110.43, 185.2)
+   3-layer h=30 [any verify] 4897 B sign 1.94x verify 0.44x ('WOTS+C', 30, 3, 4, 5, 89) ('RING', 8179, 83, 2, 4, 4, 18.57, 110.43, 185.2)
+h=30 [verify <= BIP] 3669 B sign 1.93x verify 1.00x ('WOTS+C', 30, 4, 32, 1, 482) ('RING', 8179, 83, 2, 6, 5, 18.82, 110.18, 193.7)
+h=30 [any verify] 3593 B sign 1.90x verify 4.14x ('WOTS+C', 30, 5, 128, 0, 1191) ('RING', 8179, 83, 2, 4, 4, 18.57, 110.43, 185.2)
+   3-layer h=31 [verify <= BIP] 4593 B sign 1.99x verify 0.45x ('WOTS+C', 31, 3, 4, 5, 89) ('RING', 8179, 63, 3, 4, 6, 17.44, 111.56, 163.3)
+   3-layer h=31 [any verify] 4593 B sign 1.99x verify 0.45x ('WOTS+C', 31, 3, 4, 5, 89) ('RING', 8179, 63, 3, 4, 6, 17.44, 111.56, 163.3)
+h=31 [verify <= BIP] 3365 B sign 1.90x verify 0.99x ('WOTS+C', 31, 4, 32, 1, 494) ('RING', 8179, 63, 3, 4, 6, 17.44, 111.56, 163.3)
+h=31 [any verify] 3145 B sign 1.96x verify 6.69x ('WOTS+C', 31, 5, 256, 0, 2040) ('RING', 8179, 69, 2, 5, 5, 15.03, 113.97, 161.4)
+   3-layer h=32 [verify <= BIP] 4481 B sign 1.88x verify 0.54x ('WOTS+C', 32, 3, 4, 6, 87) ('RING', 4093, 59, 5, 3, 7, 17.53, 111.47, 166.1)
+   3-layer h=32 [any verify] 4481 B sign 1.88x verify 0.54x ('WOTS+C', 32, 3, 4, 6, 87) ('RING', 4093, 59, 5, 3, 7, 17.53, 111.47, 166.1)
+h=32 [verify <= BIP] 3237 B sign 1.96x verify 1.00x ('WOTS+C', 32, 4, 32, 1, 494) ('RING', 8179, 54, 4, 5, 9, 14.98, 114.02, 160.6)
+h=32 [any verify] 3033 B sign 1.87x verify 6.79x ('WOTS+C', 32, 5, 256, 0, 2040) ('RING', 4093, 62, 4, 3, 6, 15.66, 113.34, 163.2)
+   3-layer h=33 [verify <= BIP] 4369 B sign 1.93x verify 0.50x ('WOTS+C', 33, 3, 4, 6, 87) ('RING', 4093, 51, 5, 4, 9, 17.79, 111.21, 155.7)
+   3-layer h=33 [any verify] 4369 B sign 1.93x verify 0.50x ('WOTS+C', 33, 3, 4, 6, 87) ('RING', 4093, 51, 5, 4, 9, 17.79, 111.21, 155.7)
+h=33 [verify <= BIP] 3173 B sign 1.94x verify 1.00x ('WOTS+C', 33, 4, 32, 1, 482) ('RING', 8179, 49, 4, 5, 7, 16.55, 112.45, 141.9)
+h=33 [any verify] 2921 B sign 1.92x verify 6.75x ('WOTS+C', 33, 5, 256, 0, 2040) ('RING', 4093, 54, 4, 5, 9, 15.29, 113.71, 159.6)
+   3-layer h=34 [verify <= BIP] 4353 B sign 1.96x verify 0.54x ('WOTS+C', 34, 3, 4, 6, 87) ('RING', 2029, 50, 6, 3, 8, 18.33, 110.67, 148.9)
+   3-layer h=34 [any verify] 4353 B sign 1.96x verify 0.54x ('WOTS+C', 34, 3, 4, 6, 87) ('RING', 2029, 50, 6, 3, 8, 18.33, 110.67, 148.9)
+h=34 [verify <= BIP] 3141 B sign 1.67x verify 1.00x ('WOTS+C', 34, 4, 32, 1, 494) ('RING', 4093, 47, 5, 4, 7, 17.51, 111.49, 139.4)
+h=34 [any verify] 2873 B sign 1.87x verify 6.83x ('WOTS+C', 34, 5, 256, 0, 2040) ('RING', 2029, 51, 6, 4, 11, 16.44, 112.56, 163.5)
+   3-layer h=35 [verify <= BIP] 4353 B sign 1.98x verify 0.44x ('WOTS+C', 35, 3, 4, 6, 87) ('RING', 2029, 49, 4, 5, 9, 16.11, 112.89, 145.1)
+   3-layer h=35 [any verify] 4353 B sign 1.98x verify 0.44x ('WOTS+C', 35, 3, 4, 6, 87) ('RING', 2029, 49, 4, 5, 9, 16.11, 112.89, 145.1)
+h=35 [verify <= BIP] 3093 B sign 1.79x verify 0.99x ('WOTS+C', 35, 4, 32, 1, 494) ('RING', 4093, 43, 5, 4, 9, 18.16, 110.84, 133.4)
+h=35 [any verify] 2825 B sign 1.95x verify 6.76x ('WOTS+C', 35, 5, 256, 0, 2040) ('RING', 2029, 47, 5, 4, 9, 16.85, 112.15, 143.5)
+   3-layer h=36 [verify <= BIP] 4465 B sign 2.00x verify 0.41x ('WOTS+C', 36, 3, 4, 5, 89) ('RING', 1019, 53, 3, 6, 8, 14.06, 114.94, 144.8)
+   3-layer h=36 [any verify] 4465 B sign 2.00x verify 0.41x ('WOTS+C', 36, 3, 4, 5, 89) ('RING', 1019, 53, 3, 6, 8, 14.06, 114.94, 144.8)
+h=36 [verify <= BIP] 3077 B sign 1.86x verify 0.98x ('WOTS+C', 36, 4, 32, 1, 494) ('RING', 4093, 41, 5, 6, 12, 17.94, 111.06, 135.2)
+h=36 [any verify] 2885 B sign 1.88x verify 2.04x ('WOTS+C', 36, 4, 64, 1, 654) ('RING', 1019, 47, 6, 4, 11, 15.57, 113.43, 150.7)
+h=37 [verify <= BIP] 3077 B sign 1.86x verify 1.00x ('WOTS+C', 37, 4, 32, 1, 494) ('RING', 2029, 41, 6, 6, 11, 18.09, 110.91, 134.7)
+h=37 [any verify] 2921 B sign 1.80x verify 3.98x ('WOTS+C', 37, 5, 128, 1, 1128) ('RING', 2029, 41, 6, 3, 8, 17.26, 111.74, 124.4)
+h=38 [verify <= BIP] 3061 B sign 1.98x verify 1.00x ('WOTS+C', 38, 4, 32, 1, 494) ('RING', 2029, 39, 6, 5, 11, 16.62, 112.38, 129.9)
+h=38 [any verify] 2905 B sign 1.92x verify 3.96x ('WOTS+C', 38, 5, 128, 1, 1128) ('RING', 2029, 39, 6, 5, 12, 16.36, 112.64, 131.7)
+h=39 [verify <= BIP] 3093 B sign 1.97x verify 1.00x ('WOTS+C', 39, 4, 32, 1, 482) ('RING', 1019, 41, 5, 6, 10, 16.16, 112.84, 128.9)
+h=39 [any verify] 2905 B sign 1.97x verify 3.96x ('WOTS+C', 39, 5, 128, 1, 1128) ('RING', 1019, 39, 6, 4, 10, 17.28, 111.72, 125.9)
+h=40 [verify <= BIP] 3333 B sign 1.91x verify 0.84x ('WOTS+C', 40, 4, 16, 3, 218) ('RING', 1019, 39, 6, 5, 12, 13.77, 115.23, 130.7)
+h=40 [any verify] 2937 B sign 1.99x verify 3.98x ('WOTS+C', 40, 5, 128, 1, 1128) ('RING', 509, 41, 6, 3, 8, 15.29, 113.71, 122.4)
+h=41 [verify <= BIP] 3397 B sign 1.61x verify 0.87x ('WOTS+C', 41, 4, 16, 2, 225) ('RING', 509, 39, 6, 4, 10, 15.35, 113.65, 124.9)
+h=41 [any verify] 3021 B sign 1.80x verify 8.05x ('WOTS+C', 41, 6, 256, 0, 2040) ('RING', 509, 39, 6, 4, 10, 15.35, 113.65, 124.9)
+h=42 [verify <= BIP] 3397 B sign 1.97x verify 0.86x ('WOTS+C', 42, 4, 16, 2, 225) ('RING', 509, 38, 6, 3, 8, 17.16, 111.84, 114.2)
+h=42 [any verify] 3037 B sign 1.93x verify 8.05x ('WOTS+C', 42, 6, 256, 0, 2040) ('RING', 509, 39, 6, 5, 12, 12.41, 116.59, 129.7)
+h=43 [verify <= BIP] 3529 B sign 1.97x verify 0.99x ('WOTS+C', 43, 5, 32, 0, 577) ('RING', 1019, 34, 6, 5, 12, 19.21, 109.79, 115.5)
+h=43 [any verify] 3145 B sign 1.90x verify 2.39x ('WOTS+C', 43, 5, 64, 1, 654) ('RING', 1019, 35, 6, 4, 10, 17.17, 111.83, 114.2)
+h=44 [verify <= BIP] 3545 B sign 1.82x verify 0.99x ('WOTS+C', 44, 5, 32, 0, 577) ('RING', 1019, 34, 6, 5, 12, 17.1, 111.9, 115.5)
+h=44 [any verify] 3193 B sign 1.95x verify 2.41x ('WOTS+C', 44, 5, 64, 1, 654) ('RING', 509, 38, 6, 3, 8, 13.0, 116.0, 114.2)
+h=45 [verify <= BIP] 3545 B sign 1.98x verify 0.99x ('WOTS+C', 45, 5, 32, 0, 577) ('RING', 509, 34, 6, 5, 12, 18.28, 110.72, 114.5)
+h=45 [any verify] 3197 B sign 2.00x verify 4.67x ('WOTS+C', 45, 6, 128, 1, 1128) ('RING', 509, 34, 6, 5, 12, 18.28, 110.72, 114.5)
+h=46 [verify <= BIP] 3577 B sign 1.89x verify 1.00x ('WOTS+C', 46, 5, 32, 0, 564) ('RING', 509, 35, 5, 6, 9, 18.04, 110.96, 108.2)
+h=46 [any verify] 3229 B sign 1.99x verify 4.68x ('WOTS+C', 46, 6, 128, 1, 1128) ('RING', 509, 35, 6, 4, 10, 14.05, 114.95, 113.2)
+h=47 [verify <= BIP] 3657 B sign 1.98x verify 1.00x ('WOTS+C', 47, 5, 32, 0, 564) ('RING', 509, 39, 4, 5, 8, 8.5, 120.5, 114.6)
+h=47 [any verify] 3297 B sign 1.93x verify 9.32x ('WOTS+C', 47, 7, 256, 0, 2040) ('RING', 509, 34, 6, 5, 12, 14.19, 114.81, 114.5)
+h=48 [verify <= BIP] 3833 B sign 1.96x verify 0.96x ('WOTS+C', 48, 5, 16, 3, 218) ('RING', 509, 34, 6, 5, 12, 12.19, 116.81, 114.5)
+h=48 [any verify] 3501 B sign 1.63x verify 2.80x ('WOTS+C', 48, 6, 64, 1, 654) ('RING', 1019, 31, 6, 4, 11, 18.58, 110.42, 103.5)
+h=49 [verify <= BIP] 3881 B sign 1.75x verify 0.98x ('WOTS+C', 49, 5, 16, 2, 225) ('RING', 509, 31, 6, 4, 11, 19.03, 109.97, 102.5)
+h=49 [any verify] 3501 B sign 1.85x verify 2.80x ('WOTS+C', 49, 6, 64, 1, 654) ('RING', 509, 31, 6, 4, 11, 19.03, 109.97, 102.5)
+h=50 [verify <= BIP] 3897 B sign 1.69x verify 0.98x ('WOTS+C', 50, 5, 16, 2, 225) ('RING', 509, 31, 6, 4, 11, 17.47, 111.53, 102.5)
+h=50 [any verify] 3517 B sign 1.84x verify 2.81x ('WOTS+C', 50, 6, 64, 1, 654) ('RING', 509, 31, 6, 4, 11, 17.47, 111.53, 102.5)
+BIP: 5777 B, sign 1,707,229, verify 1,578; budget 2.0x; margin 1.0 bits
+=== ring bottom key, verify <= BIP ===
+   size 3061 B  sign 1.98x  verify 1.00x (1,573 C)
+   hypertree ('WOTS+C', 38, 4, 32, 1, 494)
+   bottom key ('RING', 2029, 39, 6, 5, 11, 16.62, 112.38, 129.9)  (m, layers, chain, group, sum, retry bits, bits before retry, first-use bits)
+=== ring bottom key, any verify ===
+   size 2825 B  sign 1.95x  verify 6.76x (10,673 C)
+   hypertree ('WOTS+C', 35, 5, 256, 0, 2040)
+   bottom key ('RING', 2029, 47, 5, 4, 9, 16.85, 112.15, 143.5)  (m, layers, chain, group, sum, retry bits, bits before retry, first-use bits)
+
+=================== results-published/ring_opt_8x.txt (11062 bytes) ===================
+140 depth codes x 8 widths [509, 1019, 2029, 4093, 8179, 16381, 32749, 65371] evaluated in 0s
+   3-layer h=28 [verify <= BIP] 3121 B sign 7.22x verify 0.98x ('WOTS+C', 28, 3, 64, 0, 1007) ('RING', 32749, 83, 2, 4, 4, 17.94, 111.06, 187.2)
+   3-layer h=28 [any verify] 2929 B sign 7.88x verify 2.46x ('WOTS+C', 28, 3, 128, 1, 1128) ('RING', 32749, 83, 2, 4, 4, 17.94, 111.06, 187.2)
+h=28 [verify <= BIP] 3121 B sign 7.22x verify 0.98x ('WOTS+C', 28, 3, 64, 0, 1007) ('RING', 32749, 83, 2, 4, 4, 17.94, 111.06, 187.2)
+h=28 [any verify] 2929 B sign 7.88x verify 2.46x ('WOTS+C', 28, 3, 128, 1, 1128) ('RING', 32749, 83, 2, 4, 4, 17.94, 111.06, 187.2)
+   3-layer h=29 [verify <= BIP] 2817 B sign 7.66x verify 0.99x ('WOTS+C', 29, 3, 64, 0, 1007) ('RING', 32749, 63, 3, 4, 6, 17.15, 111.85, 165.4)
+   3-layer h=29 [any verify] 2689 B sign 7.67x verify 2.42x ('WOTS+C', 29, 3, 128, 1, 1128) ('RING', 32749, 67, 2, 4, 4, 18.1, 110.9, 154.2)
+h=29 [verify <= BIP] 2817 B sign 7.66x verify 0.99x ('WOTS+C', 29, 3, 64, 0, 1007) ('RING', 32749, 63, 3, 4, 6, 17.15, 111.85, 165.4)
+h=29 [any verify] 2689 B sign 7.67x verify 2.42x ('WOTS+C', 29, 3, 128, 1, 1128) ('RING', 32749, 67, 2, 4, 4, 18.1, 110.9, 154.2)
+   3-layer h=30 [verify <= BIP] 2689 B sign 7.39x verify 0.99x ('WOTS+C', 30, 3, 64, 0, 985) ('RING', 32749, 54, 3, 5, 7, 19.39, 109.61, 149.0)
+   3-layer h=30 [any verify] 2561 B sign 7.68x verify 2.50x ('WOTS+C', 30, 3, 128, 1, 1128) ('RING', 16381, 59, 4, 4, 7, 19.81, 109.19, 167.8)
+h=30 [verify <= BIP] 2689 B sign 7.39x verify 0.99x ('WOTS+C', 30, 3, 64, 0, 985) ('RING', 32749, 54, 3, 5, 7, 19.39, 109.61, 149.0)
+h=30 [any verify] 2561 B sign 7.68x verify 2.50x ('WOTS+C', 30, 3, 128, 1, 1128) ('RING', 16381, 59, 4, 4, 7, 19.81, 109.19, 167.8)
+   3-layer h=31 [verify <= BIP] 2641 B sign 7.33x verify 0.99x ('WOTS+C', 31, 3, 64, 0, 1007) ('RING', 16381, 51, 4, 4, 7, 20.58, 108.42, 147.2)
+   3-layer h=31 [any verify] 2513 B sign 7.93x verify 2.44x ('WOTS+C', 31, 3, 128, 1, 1128) ('RING', 16381, 55, 3, 4, 6, 17.8, 111.2, 145.4)
+h=31 [verify <= BIP] 2641 B sign 7.33x verify 0.99x ('WOTS+C', 31, 3, 64, 0, 1007) ('RING', 16381, 51, 4, 4, 7, 20.58, 108.42, 147.2)
+h=31 [any verify] 2501 B sign 7.49x verify 5.10x ('WOTS+C', 31, 4, 256, 1, 1913) ('RING', 32749, 47, 4, 4, 7, 19.37, 109.63, 137.9)
+   3-layer h=32 [verify <= BIP] 2593 B sign 7.49x verify 0.97x ('WOTS+C', 32, 3, 64, 0, 1007) ('RING', 16381, 47, 4, 4, 7, 19.42, 109.58, 136.9)
+   3-layer h=32 [any verify] 2513 B sign 7.84x verify 1.55x ('WOTS+C', 32, 3, 64, 2, 623) ('RING', 8179, 49, 6, 5, 12, 20.37, 108.63, 164.2)
+h=32 [verify <= BIP] 2593 B sign 7.49x verify 0.97x ('WOTS+C', 32, 3, 64, 0, 1007) ('RING', 16381, 47, 4, 4, 7, 19.42, 109.58, 136.9)
+h=32 [any verify] 2453 B sign 6.76x verify 5.17x ('WOTS+C', 32, 4, 256, 1, 1913) ('RING', 16381, 44, 6, 3, 8, 20.67, 108.33, 135.5)
+   3-layer h=33 [verify <= BIP] 2561 B sign 7.79x verify 0.99x ('WOTS+C', 33, 3, 64, 0, 985) ('RING', 16381, 44, 4, 5, 8, 19.11, 109.89, 132.9)
+   3-layer h=33 [any verify] 2497 B sign 7.47x verify 1.59x ('WOTS+C', 33, 3, 64, 1, 654) ('RING', 8179, 44, 6, 3, 8, 20.79, 108.21, 134.5)
+h=33 [verify <= BIP] 2561 B sign 7.79x verify 0.99x ('WOTS+C', 33, 3, 64, 0, 985) ('RING', 16381, 44, 4, 5, 8, 19.11, 109.89, 132.9)
+h=33 [any verify] 2421 B sign 7.63x verify 5.15x ('WOTS+C', 33, 4, 256, 1, 1913) ('RING', 16381, 41, 6, 3, 8, 21.26, 107.74, 127.4)
+   3-layer h=34 [verify <= BIP] 2593 B sign 7.13x verify 0.99x ('WOTS+C', 34, 3, 32, 2, 371) ('RING', 16381, 39, 6, 5, 12, 19.7, 109.3, 134.7)
+   3-layer h=34 [any verify] 2497 B sign 7.93x verify 1.55x ('WOTS+C', 34, 3, 64, 1, 654) ('RING', 8179, 43, 5, 4, 9, 17.93, 111.07, 134.4)
+h=34 [verify <= BIP] 2593 B sign 7.13x verify 0.99x ('WOTS+C', 34, 3, 32, 2, 371) ('RING', 16381, 39, 6, 5, 12, 19.7, 109.3, 134.7)
+h=34 [any verify] 2405 B sign 7.10x verify 5.13x ('WOTS+C', 34, 4, 256, 1, 1913) ('RING', 16381, 39, 6, 5, 12, 19.7, 109.3, 134.7)
+   3-layer h=35 [verify <= BIP] 2593 B sign 6.76x verify 1.00x ('WOTS+C', 35, 3, 32, 2, 371) ('RING', 8179, 39, 6, 4, 10, 19.85, 109.15, 128.9)
+   3-layer h=35 [any verify] 2593 B sign 6.76x verify 1.00x ('WOTS+C', 35, 3, 32, 2, 371) ('RING', 8179, 39, 6, 4, 10, 19.85, 109.15, 128.9)
+h=35 [verify <= BIP] 2593 B sign 6.76x verify 1.00x ('WOTS+C', 35, 3, 32, 2, 371) ('RING', 8179, 39, 6, 4, 10, 19.85, 109.15, 128.9)
+h=35 [any verify] 2405 B sign 6.37x verify 5.13x ('WOTS+C', 35, 4, 256, 1, 1913) ('RING', 8179, 39, 6, 4, 10, 19.85, 109.15, 128.9)
+   3-layer h=36 [verify <= BIP] 2593 B sign 7.11x verify 1.00x ('WOTS+C', 36, 3, 32, 2, 371) ('RING', 4093, 39, 6, 4, 10, 20.07, 108.93, 127.9)
+   3-layer h=36 [any verify] 2593 B sign 7.11x verify 1.00x ('WOTS+C', 36, 3, 32, 2, 371) ('RING', 4093, 39, 6, 4, 10, 20.07, 108.93, 127.9)
+h=36 [verify <= BIP] 2593 B sign 7.11x verify 1.00x ('WOTS+C', 36, 3, 32, 2, 371) ('RING', 4093, 39, 6, 4, 10, 20.07, 108.93, 127.9)
+h=36 [any verify] 2405 B sign 6.37x verify 5.13x ('WOTS+C', 36, 4, 256, 1, 1913) ('RING', 4093, 39, 6, 4, 10, 20.07, 108.93, 127.9)
+   3-layer h=37 [verify <= BIP] 2641 B sign 7.93x verify 1.00x ('WOTS+C', 37, 3, 32, 2, 382) ('RING', 1019, 43, 6, 4, 10, 17.2, 111.8, 137.5)
+   3-layer h=37 [any verify] 2641 B sign 7.92x verify 1.03x ('WOTS+C', 37, 3, 32, 2, 371) ('RING', 1019, 43, 6, 4, 11, 17.17, 111.83, 138.9)
+h=37 [verify <= BIP] 2641 B sign 7.93x verify 1.00x ('WOTS+C', 37, 3, 32, 2, 382) ('RING', 1019, 43, 6, 4, 10, 17.2, 111.8, 137.5)
+h=37 [any verify] 2405 B sign 7.44x verify 5.13x ('WOTS+C', 37, 4, 256, 1, 1913) ('RING', 2029, 39, 6, 4, 10, 20.57, 108.43, 126.9)
+   3-layer h=38 [verify <= BIP] 2833 B sign 7.80x verify 0.70x ('WOTS+C', 38, 3, 16, 3, 218) ('RING', 2029, 38, 6, 3, 8, 21.14, 107.86, 116.2)
+   3-layer h=38 [any verify] 2833 B sign 7.80x verify 0.70x ('WOTS+C', 38, 3, 16, 3, 218) ('RING', 2029, 38, 6, 3, 8, 21.14, 107.86, 116.2)
+h=38 [verify <= BIP] 2833 B sign 7.80x verify 0.70x ('WOTS+C', 38, 3, 16, 3, 218) ('RING', 2029, 38, 6, 3, 8, 21.14, 107.86, 116.2)
+h=38 [any verify] 2421 B sign 7.74x verify 5.13x ('WOTS+C', 38, 4, 256, 1, 1913) ('RING', 2029, 39, 6, 5, 12, 16.36, 112.64, 131.7)
+   3-layer h=39 [verify <= BIP] 2849 B sign 7.52x verify 0.70x ('WOTS+C', 39, 3, 16, 3, 218) ('RING', 1019, 39, 6, 4, 10, 17.28, 111.72, 125.9)
+   3-layer h=39 [any verify] 2849 B sign 7.52x verify 0.70x ('WOTS+C', 39, 3, 16, 3, 218) ('RING', 1019, 39, 6, 4, 10, 17.28, 111.72, 125.9)
+h=39 [verify <= BIP] 2849 B sign 7.52x verify 0.70x ('WOTS+C', 39, 3, 16, 3, 218) ('RING', 1019, 39, 6, 4, 10, 17.28, 111.72, 125.9)
+h=39 [any verify] 2581 B sign 6.48x verify 3.19x ('WOTS+C', 39, 4, 128, 1, 1128) ('RING', 4093, 35, 6, 6, 12, 20.55, 108.45, 120.1)
+   3-layer h=40 [verify <= BIP] 4129 B sign 7.79x verify 0.43x ('WOTS+C', 40, 3, 4, 8, 84) ('RING', 4093, 35, 6, 6, 12, 17.99, 111.01, 120.1)
+   3-layer h=40 [any verify] 4129 B sign 7.79x verify 0.43x ('WOTS+C', 40, 3, 4, 8, 84) ('RING', 4093, 35, 6, 6, 12, 17.99, 111.01, 120.1)
+h=40 [verify <= BIP] 2965 B sign 4.62x verify 1.00x ('WOTS+C', 40, 4, 32, 2, 451) ('RING', 4093, 34, 6, 5, 11, 20.47, 108.53, 115.9)
+h=40 [any verify] 2581 B sign 7.04x verify 3.19x ('WOTS+C', 40, 4, 128, 1, 1128) ('RING', 4093, 34, 6, 5, 12, 20.37, 108.63, 117.5)
+   3-layer h=41 [verify <= BIP] 4161 B sign 7.81x verify 0.43x ('WOTS+C', 41, 3, 4, 7, 86) ('RING', 2029, 34, 6, 5, 12, 20.77, 108.23, 116.5)
+   3-layer h=41 [any verify] 4161 B sign 7.81x verify 0.43x ('WOTS+C', 41, 3, 4, 7, 86) ('RING', 2029, 34, 6, 5, 12, 20.77, 108.23, 116.5)
+h=41 [verify <= BIP] 2965 B sign 5.08x verify 1.00x ('WOTS+C', 41, 4, 32, 2, 451) ('RING', 2029, 34, 6, 5, 11, 20.9, 108.1, 114.9)
+h=41 [any verify] 2597 B sign 7.58x verify 3.19x ('WOTS+C', 41, 4, 128, 1, 1128) ('RING', 2029, 35, 6, 6, 12, 18.58, 110.42, 119.1)
+   3-layer h=42 [verify <= BIP] 4193 B sign 7.99x verify 0.43x ('WOTS+C', 42, 3, 4, 7, 86) ('RING', 2029, 35, 6, 6, 12, 16.27, 112.73, 119.1)
+   3-layer h=42 [any verify] 4193 B sign 7.99x verify 0.43x ('WOTS+C', 42, 3, 4, 7, 86) ('RING', 2029, 35, 6, 6, 12, 16.27, 112.73, 119.1)
+h=42 [verify <= BIP] 2965 B sign 6.12x verify 1.00x ('WOTS+C', 42, 4, 32, 2, 451) ('RING', 1019, 34, 6, 5, 11, 21.61, 107.39, 113.9)
+h=42 [any verify] 2633 B sign 6.39x verify 6.32x ('WOTS+C', 42, 5, 256, 1, 1913) ('RING', 1019, 34, 6, 5, 12, 21.43, 107.57, 115.5)
+h=43 [verify <= BIP] 2981 B sign 5.28x verify 1.00x ('WOTS+C', 43, 4, 32, 2, 451) ('RING', 1019, 34, 6, 5, 10, 19.88, 109.12, 111.8)
+h=43 [any verify] 2649 B sign 5.66x verify 6.32x ('WOTS+C', 43, 5, 256, 1, 1913) ('RING', 1019, 34, 6, 5, 12, 19.21, 109.79, 115.5)
+h=44 [verify <= BIP] 2981 B sign 6.48x verify 1.00x ('WOTS+C', 44, 4, 32, 2, 451) ('RING', 509, 34, 6, 5, 10, 21.16, 107.84, 110.8)
+h=44 [any verify] 2649 B sign 6.62x verify 6.32x ('WOTS+C', 44, 5, 256, 1, 1913) ('RING', 509, 34, 6, 5, 12, 20.41, 108.59, 114.5)
+h=45 [verify <= BIP] 2997 B sign 6.35x verify 1.00x ('WOTS+C', 45, 4, 32, 2, 451) ('RING', 509, 34, 6, 5, 10, 19.04, 109.96, 110.8)
+h=45 [any verify] 2665 B sign 6.57x verify 6.32x ('WOTS+C', 45, 5, 256, 1, 1913) ('RING', 509, 34, 6, 5, 12, 18.28, 110.72, 114.5)
+h=46 [verify <= BIP] 2997 B sign 7.74x verify 1.00x ('WOTS+C', 46, 4, 32, 2, 451) ('RING', 2029, 31, 6, 4, 11, 19.92, 109.08, 104.4)
+h=46 [any verify] 2681 B sign 7.58x verify 6.32x ('WOTS+C', 46, 5, 256, 1, 1913) ('RING', 509, 34, 6, 5, 12, 16.22, 112.78, 114.5)
+h=47 [verify <= BIP] 3029 B sign 7.55x verify 1.00x ('WOTS+C', 47, 4, 32, 2, 440) ('RING', 509, 34, 5, 5, 9, 17.37, 111.63, 106.5)
+h=47 [any verify] 2905 B sign 5.83x verify 3.92x ('WOTS+C', 47, 5, 128, 1, 1128) ('RING', 1019, 31, 6, 4, 11, 20.18, 108.82, 103.5)
+h=48 [verify <= BIP] 3109 B sign 7.91x verify 0.98x ('WOTS+C', 48, 4, 32, 1, 482) ('RING', 509, 34, 5, 5, 11, 14.55, 114.45, 109.6)
+h=48 [any verify] 2905 B sign 6.79x verify 3.92x ('WOTS+C', 48, 5, 128, 1, 1128) ('RING', 509, 31, 6, 4, 11, 20.75, 108.25, 102.5)
+h=49 [verify <= BIP] 3317 B sign 7.62x verify 0.79x ('WOTS+C', 49, 4, 16, 3, 218) ('RING', 1019, 29, 6, 5, 12, 20.99, 108.01, 100.3)
+h=49 [any verify] 2905 B sign 7.73x verify 3.90x ('WOTS+C', 49, 5, 128, 1, 1128) ('RING', 1019, 29, 6, 5, 12, 20.99, 108.01, 100.3)
+h=50 [verify <= BIP] 3333 B sign 7.97x verify 0.79x ('WOTS+C', 50, 4, 16, 3, 218) ('RING', 1019, 29, 6, 5, 12, 19.49, 109.51, 100.3)
+h=50 [any verify] 2909 B sign 7.21x verify 7.51x ('WOTS+C', 50, 6, 256, 1, 1913) ('RING', 509, 29, 6, 5, 12, 21.62, 107.38, 99.3)
+BIP: 5777 B, sign 1,707,229, verify 1,578; budget 8.0x; margin 1.0 bits
+=== ring bottom key, verify <= BIP ===
+   size 2561 B  sign 7.79x  verify 0.99x (1,570 C)
+   hypertree ('WOTS+C', 33, 3, 64, 0, 985)
+   bottom key ('RING', 16381, 44, 4, 5, 8, 19.11, 109.89, 132.9)  (m, layers, chain, group, sum, retry bits, bits before retry, first-use bits)
+=== ring bottom key, any verify ===
+   size 2405 B  sign 6.37x  verify 5.13x (8,100 C)
+   hypertree ('WOTS+C', 36, 4, 256, 1, 1913)
+   bottom key ('RING', 4093, 39, 6, 4, 10, 20.07, 108.93, 127.9)  (m, layers, chain, group, sum, retry bits, bits before retry, first-use bits)
+
+=================== results-published/ring_selftest.txt (58 bytes) ===================
+fast counter matches brute force on 1120 random histories
+
+=================== results-published/shrincs_search2_1x.txt (2096 bytes) ===================
+h 24 44 556
+h 25 45 600
+h 26 45 599
+h 27 45 614
+h 28 46 617
+h 29 45 640
+h 30 45 640
+h 31 46 656
+h 32 49 667
+h 33 49 666
+h 34 49 656
+h 35 48 664
+h 36 48 679
+h 37 49 697
+h 38 48 715
+h 39 50 720
+h 40 52 723
+h 41 52 720
+h 42 52 721
+h 43 52 731
+h 44 55 744
+h 45 53 769
+h 46 53 753
+h 47 55 762
+h 48 54 764
+h 49 54 795
+h 50 55 803
+h 51 53 796
+h 52 53 777
+h 53 54 774
+h 54 54 780
+h 55 53 784
+h 56 53 798
+h 57 51 803
+h 58 51 800
+h 59 53 810
+h 60 52 809
+h 61 51 798
+h 62 52 802
+h 63 50 809
+h 64 49 810
+h 65 50 799
+h 66 51 803
+h 67 51 813
+h 68 48 801
+h 69 47 761
+h 70 47 761
+h 71 48 770
+h 72 49 780
+BIP: 5777 B, sign 1,707,229, verify 1,578; budget 1.0x
+=== verify <= BIP ===
+A standard parts (WOTS-TW + FORS)
+   size 5777 B  sign 1.00x  verify 1.00x (1,578 C)
+   hypertree ('WOTS-TW', 45, 5, 16)
+   bottom key ('FORS', 10, 13, 0, 130.238)
+B WOTS+C + FORS with zero bits
+   size 4997 B  sign 0.93x  verify 0.99x (1,562 C)
+   hypertree ('WOTS+C', 40, 5, 32, 0, 539)
+   bottom key ('FORS', 10, 13, 15, 128.181)
+C WOTS+C + PORS+FP
+   size 4725 B  sign 0.95x  verify 0.98x (1,542 C)
+   hypertree ('WOTS+C', 41, 5, 32, 0, 539)
+   bottom key ('PORS+FP', 12, 12, 0, 110, 128.792, 14.28, 1929.0)
+D WOTS+C + BGS-CC
+   size 3605 B  sign 0.97x  verify 0.85x (1,335 C)
+   hypertree ('WOTS+C', 37, 4, 16, 2, 225)
+   bottom key ('BGS-CC', 1, 5, 10, 1, 5, [2, 4, 4, 5, 4, 4], 10, 141312, 128.013)
+=== any verify ===
+A standard parts (WOTS-TW + FORS)
+   size 5361 B  sign 0.99x  verify 6.38x (10,061 C)
+   hypertree ('WOTS-TW', 44, 7, 128)
+   bottom key ('FORS', 11, 12, 0, 128.25)
+B WOTS+C + FORS with zero bits
+   size 4825 B  sign 0.90x  verify 2.68x (4,236 C)
+   hypertree ('WOTS+C', 43, 6, 64, 1, 654)
+   bottom key ('FORS', 10, 12, 14, 128.832)
+C WOTS+C + PORS+FP
+   size 4521 B  sign 0.96x  verify 2.67x (4,214 C)
+   hypertree ('WOTS+C', 43, 6, 64, 1, 654)
+   bottom key ('PORS+FP', 10, 13, 1, 101, 128.125, 13.88, 1753.2)
+D WOTS+C + BGS-CC
+   size 3353 B  sign 0.98x  verify 2.39x (3,778 C)
+   hypertree ('WOTS+C', 37, 5, 64, 1, 654)
+   bottom key ('BGS-CC', 1, 5, 10, 1, 4, [3, 4, 4, 4, 4, 5], 10, 51200, 128.004)
+
+=================== results-published/shrincs_search2_2x.txt (2108 bytes) ===================
+h 24 46 658
+h 25 46 673
+h 26 47 663
+h 27 47 674
+h 28 49 696
+h 29 48 713
+h 30 48 728
+h 31 49 743
+h 32 52 758
+h 33 52 785
+h 34 52 768
+h 35 52 774
+h 36 52 795
+h 37 52 785
+h 38 52 805
+h 39 55 829
+h 40 56 838
+h 41 56 842
+h 42 56 853
+h 43 57 857
+h 44 59 876
+h 45 59 892
+h 46 58 895
+h 47 59 883
+h 48 59 866
+h 49 59 908
+h 50 61 932
+h 51 59 943
+h 52 58 931
+h 53 59 913
+h 54 60 919
+h 55 60 930
+h 56 59 933
+h 57 58 930
+h 58 56 942
+h 59 58 934
+h 60 59 944
+h 61 59 943
+h 62 59 955
+h 63 59 957
+h 64 57 969
+h 65 57 967
+h 66 57 963
+h 67 56 957
+h 68 55 952
+h 69 55 938
+h 70 54 942
+h 71 54 964
+h 72 55 979
+BIP: 5777 B, sign 1,707,229, verify 1,578; budget 2.0x
+=== verify <= BIP ===
+A standard parts (WOTS-TW + FORS)
+   size 5377 B  sign 1.87x  verify 0.83x (1,311 C)
+   hypertree ('WOTS-TW', 41, 4, 16)
+   bottom key ('FORS', 11, 13, 0, 128.454)
+B WOTS+C + FORS with zero bits
+   size 4661 B  sign 1.91x  verify 0.99x (1,556 C)
+   hypertree ('WOTS+C', 44, 5, 32, 1, 506)
+   bottom key ('FORS', 8, 14, 16, 128.284)
+C WOTS+C + PORS+FP
+   size 4401 B  sign 1.96x  verify 1.00x (1,573 C)
+   hypertree ('WOTS+C', 39, 4, 32, 1, 434)
+   bottom key ('PORS+FP', 12, 13, 0, 122, 128.975, 14.11, 2120.4)
+D WOTS+C + BGS-CC
+   size 3173 B  sign 1.87x  verify 1.00x (1,578 C)
+   hypertree ('WOTS+C', 38, 4, 32, 1, 482)
+   bottom key ('BGS-CC', 1, 6, 8, 0, 2, [3, 4, 4, 4, 4, 4, 5], 11, 71680, 128.006)
+=== any verify ===
+A standard parts (WOTS-TW + FORS)
+   size 4993 B  sign 1.87x  verify 10.86x (17,132 C)
+   hypertree ('WOTS-TW', 45, 7, 256)
+   bottom key ('FORS', 10, 13, 0, 130.238)
+B WOTS+C + FORS with zero bits
+   size 4393 B  sign 1.99x  verify 7.90x (12,459 C)
+   hypertree ('WOTS+C', 41, 6, 256, 0, 2040)
+   bottom key ('FORS', 9, 14, 13, 128.784)
+C WOTS+C + PORS+FP
+   size 4137 B  sign 2.00x  verify 7.88x (12,440 C)
+   hypertree ('WOTS+C', 42, 6, 256, 0, 2040)
+   bottom key ('PORS+FP', 11, 12, 5, 107, 128.549, 14.07, 1862.0)
+D WOTS+C + BGS-CC
+   size 3001 B  sign 1.98x  verify 3.93x (6,201 C)
+   hypertree ('WOTS+C', 39, 5, 128, 1, 1128)
+   bottom key ('BGS-CC', 1, 6, 8, 0, 0, [3, 4, 4, 5, 4, 4, 4], 11, 229376, 128.026)
+
+=================== results-published/shrincs_search2_8x.txt (2139 bytes) ===================
+h 24 50 794
+h 25 50 820
+h 26 51 828
+h 27 50 849
+h 28 52 843
+h 29 51 857
+h 30 51 847
+h 31 53 870
+h 32 55 899
+h 33 57 918
+h 34 57 941
+h 35 56 936
+h 36 58 969
+h 37 58 1006
+h 38 57 1013
+h 39 59 1014
+h 40 62 1014
+h 41 61 1042
+h 42 62 1036
+h 43 63 1046
+h 44 66 1064
+h 45 65 1089
+h 46 65 1106
+h 47 67 1123
+h 48 67 1119
+h 49 67 1159
+h 50 67 1180
+h 51 67 1163
+h 52 68 1185
+h 53 69 1194
+h 54 67 1186
+h 55 67 1144
+h 56 68 1175
+h 57 68 1208
+h 58 66 1219
+h 59 68 1217
+h 60 70 1225
+h 61 68 1244
+h 62 69 1227
+h 63 68 1240
+h 64 68 1239
+h 65 69 1259
+h 66 68 1276
+h 67 68 1267
+h 68 66 1260
+h 69 66 1234
+h 70 66 1244
+h 71 67 1268
+h 72 68 1298
+BIP: 5777 B, sign 1,707,229, verify 1,578; budget 8.0x
+=== verify <= BIP ===
+A standard parts (WOTS-TW + FORS)
+   size 4929 B  sign 7.78x  verify 1.00x (1,572 C)
+   hypertree ('WOTS-TW', 36, 3, 32)
+   bottom key ('FORS', 11, 16, 0, 128.301)
+B WOTS+C + FORS with zero bits
+   size 4097 B  sign 7.93x  verify 0.98x (1,552 C)
+   hypertree ('WOTS+C', 44, 4, 32, 2, 405)
+   bottom key ('FORS', 6, 18, 18, 128.275)
+C WOTS+C + PORS+FP
+   size 3841 B  sign 7.86x  verify 1.00x (1,578 C)
+   hypertree ('WOTS+C', 47, 4, 32, 2, 394)
+   bottom key ('PORS+FP', 10, 12, 0, 85, 128.408, 17.84, 1500.2)
+D WOTS+C + BGS-CC
+   size 2673 B  sign 8.00x  verify 0.94x (1,487 C)
+   hypertree ('WOTS+C', 36, 3, 32, 2, 371)
+   bottom key ('BGS-CC', 1, 6, 7, 3, 5, [3, 4, 4, 5, 4, 4, 4], 11, 10752, 128.025)
+=== any verify ===
+A standard parts (WOTS-TW + FORS)
+   size 4337 B  sign 7.15x  verify 7.79x (12,287 C)
+   hypertree ('WOTS-TW', 44, 5, 256)
+   bottom key ('FORS', 8, 16, 0, 128.284)
+B WOTS+C + FORS with zero bits
+   size 3829 B  sign 6.50x  verify 6.18x (9,759 C)
+   hypertree ('WOTS+C', 43, 5, 256, 1, 1913)
+   bottom key ('FORS', 7, 16, 17, 128.163)
+C WOTS+C + PORS+FP
+   size 3557 B  sign 7.57x  verify 6.17x (9,739 C)
+   hypertree ('WOTS+C', 45, 5, 256, 1, 1913)
+   bottom key ('PORS+FP', 8, 15, 3, 92, 128.354, 17.57, 1579.0)
+D WOTS+C + BGS-CC
+   size 2469 B  sign 7.96x  verify 5.08x (8,016 C)
+   hypertree ('WOTS+C', 37, 4, 256, 1, 1913)
+   bottom key ('BGS-CC', 1, 7, 6, 1, 6, [3, 4, 4, 4, 5, 4, 4, 4], 13, 19456, 128.042)
+
+=================== results-published/shrincs_search_1x.txt (2687 bytes) ===================
+h=24 done
+h=25 done
+h=26 done
+h=27 done
+h=28 done
+h=30 done
+h=32 done
+h=33 done
+h=34 done
+h=35 done
+h=36 done
+h=38 done
+h=39 done
+h=40 done
+h=42 done
+h=44 done
+h=45 done
+h=46 done
+h=48 done
+h=49 done
+h=50 done
+h=51 done
+h=52 done
+h=54 done
+h=55 done
+h=56 done
+h=57 done
+h=60 done
+h=63 done
+h=64 done
+h=65 done
+h=66 done
+h=68 done
+h=69 done
+h=70 done
+h=72 done
+BIP draft stateless: size 5777 B, sign 1,707,229 C, verify 1,578 C, security 130.24 bits
+signing budget (1.0x): 1,707,229 C
+
+=== any verify ===
+1 WOTS-TW + FORS (SLH-DSA components, re-tuned)
+   size 5393 B  sign 1,676,507 C (0.98x)  verify 4,948 C
+   hypertree ('WOTS-TW', 42, 6, 64)
+   bottom key ('FORS', 10, 14, 0, 131.515)
+2 WOTS+C + FORS
+   size 5225 B  sign 1,578,834 C (0.92x)  verify 4,441 C
+   hypertree ('WOTS+C', 42, 6, 64, 0)
+   bottom key ('FORS', 10, 14, 0, 131.515)
+3 WOTS+C + FORS, zero bits
+   size 4977 B  sign 1,529,174 C (0.90x)  verify 16,555 C
+   hypertree ('WOTS+C', 40, 8, 256, 0)
+   bottom key ('FORS', 10, 13, 15, 128.181)
+4 WOTS+C zero chains + FORS, zero bits
+   size 4889 B  sign 1,564,779 C (0.92x)  verify 4,240 C
+   hypertree ('WOTS+C', 42, 6, 64, 1)
+   bottom key ('FORS', 9, 14, 9, 128.339)
+5 WOTS+C zero chains + PORS+FP
+   size 4569 B  sign 1,594,485 C (0.93x)  verify 4,217 C
+   hypertree ('WOTS+C', 42, 6, 64, 1)
+   bottom key ('PORS+FP', 10, 13, 5, 105, 128.427, 15.0, 1815.3)
+6 WOTS+C zero chains + BGS-CC
+   size 3433 B  sign 1,660,867 C (0.97x)  verify 3,801 C
+   hypertree ('WOTS+C', 35, 5, 64, 1)
+   bottom key ('BGS-CC', 1, 5, 11, 2, 4, [2, 4, 4, 4, 4, 5], 10, 133184, 128.003)
+
+=== verify <= BIP ===
+1 WOTS-TW + FORS (SLH-DSA components, re-tuned)
+   size 5777 B  sign 1,707,229 C (1.00x)  verify 1,578 C
+   hypertree ('WOTS-TW', 45, 5, 16)
+   bottom key ('FORS', 10, 13, 0, 130.238)
+2 WOTS+C + FORS
+   size 5557 B  sign 1,582,146 C (0.93x)  verify 1,442 C
+   hypertree ('WOTS+C', 45, 5, 16, 0)
+   bottom key ('FORS', 10, 13, 0, 130.238)
+3 WOTS+C + FORS, zero bits
+   size 5333 B  sign 1,564,732 C (0.92x)  verify 1,428 C
+   hypertree ('WOTS+C', 45, 5, 16, 0)
+   bottom key ('FORS', 9, 13, 10, 128.396)
+4 WOTS+C zero chains + FORS, zero bits
+   size 5173 B  sign 1,561,363 C (0.91x)  verify 1,348 C
+   hypertree ('WOTS+C', 45, 5, 16, 2)
+   bottom key ('FORS', 9, 13, 10, 128.396)
+5 WOTS+C zero chains + PORS+FP
+   size 4837 B  sign 1,701,172 C (1.00x)  verify 1,324 C
+   hypertree ('WOTS+C', 45, 5, 16, 2)
+   bottom key ('PORS+FP', 10, 12, 5, 95, 128.346, 15.1, 1655.9)
+6 WOTS+C zero chains + BGS-CC
+   size 3605 B  sign 1,659,161 C (0.97x)  verify 1,342 C
+   hypertree ('WOTS+C', 36, 4, 16, 2)
+   bottom key ('BGS-CC', 1, 6, 9, 0, 4, [2, 4, 4, 4, 4, 4, 5], 11, 136192, 128.012)
+
+
+=================== results-published/shrincs_search_2x.txt (2700 bytes) ===================
+h=24 done
+h=25 done
+h=26 done
+h=27 done
+h=28 done
+h=30 done
+h=32 done
+h=33 done
+h=34 done
+h=35 done
+h=36 done
+h=38 done
+h=39 done
+h=40 done
+h=42 done
+h=44 done
+h=45 done
+h=46 done
+h=48 done
+h=49 done
+h=50 done
+h=51 done
+h=52 done
+h=54 done
+h=55 done
+h=56 done
+h=57 done
+h=60 done
+h=63 done
+h=64 done
+h=65 done
+h=66 done
+h=68 done
+h=69 done
+h=70 done
+h=72 done
+BIP draft stateless: size 5777 B, sign 1,707,229 C, verify 1,578 C, security 130.24 bits
+signing budget (2.0x): 3,414,458 C
+
+=== any verify ===
+1 WOTS-TW + FORS (SLH-DSA components, re-tuned)
+   size 5009 B  sign 2,949,376 C (1.73x)  verify 17,133 C
+   hypertree ('WOTS-TW', 42, 7, 256)
+   bottom key ('FORS', 9, 15, 0, 128.338)
+2 WOTS+C + FORS
+   size 4745 B  sign 3,232,641 C (1.89x)  verify 12,482 C
+   hypertree ('WOTS+C', 42, 6, 256, 0)
+   bottom key ('FORS', 13, 11, 0, 128.452)
+3 WOTS+C + FORS, zero bits
+   size 4489 B  sign 3,399,420 C (1.99x)  verify 12,465 C
+   hypertree ('WOTS+C', 42, 6, 256, 0)
+   bottom key ('FORS', 10, 13, 7, 128.516)
+4 WOTS+C zero chains + FORS, zero bits
+   size 4489 B  sign 2,920,496 C (1.71x)  verify 7,161 C
+   hypertree ('WOTS+C', 42, 6, 128, 1)
+   bottom key ('FORS', 8, 15, 13, 128.045)
+5 WOTS+C zero chains + PORS+FP
+   size 4137 B  sign 3,408,168 C (2.00x)  verify 12,440 C
+   hypertree ('WOTS+C', 42, 6, 256, 0)
+   bottom key ('PORS+FP', 11, 12, 5, 107, 128.549, 14.07, 1862.0)
+6 WOTS+C zero chains + BGS-CC
+   size 3029 B  sign 3,413,591 C (2.00x)  verify 3,110 C
+   hypertree ('WOTS+C', 36, 4, 64, 1)
+   bottom key ('BGS-CC', 1, 6, 9, 0, 4, [2, 4, 4, 4, 4, 4, 5], 11, 136192, 128.012)
+
+=== verify <= BIP ===
+1 WOTS-TW + FORS (SLH-DSA components, re-tuned)
+   size 5457 B  sign 3,321,565 C (1.95x)  verify 1,315 C
+   hypertree ('WOTS-TW', 40, 4, 16)
+   bottom key ('FORS', 10, 15, 0, 133.178)
+2 WOTS+C + FORS
+   size 5281 B  sign 3,121,152 C (1.83x)  verify 1,207 C
+   hypertree ('WOTS+C', 40, 4, 16, 0)
+   bottom key ('FORS', 10, 15, 0, 133.178)
+3 WOTS+C + FORS, zero bits
+   size 4961 B  sign 2,613,241 C (1.53x)  verify 1,187 C
+   hypertree ('WOTS+C', 40, 4, 16, 0)
+   bottom key ('FORS', 10, 13, 15, 128.181)
+4 WOTS+C zero chains + FORS, zero bits
+   size 4833 B  sign 2,542,965 C (1.49x)  verify 1,123 C
+   hypertree ('WOTS+C', 40, 4, 16, 2)
+   bottom key ('FORS', 10, 13, 15, 128.181)
+5 WOTS+C zero chains + PORS+FP
+   size 4529 B  sign 3,346,287 C (1.96x)  verify 1,101 C
+   hypertree ('WOTS+C', 40, 4, 16, 2)
+   bottom key ('PORS+FP', 10, 14, 4, 111, 128.399, 16.78, 1912.7)
+6 WOTS+C zero chains + BGS-CC
+   size 3397 B  sign 3,381,287 C (1.98x)  verify 1,249 C
+   hypertree ('WOTS+C', 40, 4, 16, 3)
+   bottom key ('BGS-CC', 1, 6, 7, 0, 5, [3, 4, 4, 5, 4, 4, 3], 11, 155648, 128.035)
+
+
+=================== results-published/val2.txt (864 bytes) ===================
+## m=131 D=11 c=2 g=4 E=3: first-use 30.03
+  q=16  sampled 19.560 (halves 19.553/19.567, top1% 0.08)   layerwise nmax2 19.650  nmax3 19.459   (25s)
+  q=32  sampled 15.099 (halves 15.098/15.100, top1% 0.04)   layerwise nmax2 15.159  nmax3 14.866   (25s)
+## m=509 D=11 c=4 g=6 E=6: first-use 37.46
+  q= 2  sampled 35.458 (halves 35.443/35.472, top1% 0.35)   layerwise nmax2 35.380  nmax3 35.380   (10s)
+  q= 8  sampled 30.482 (halves 30.493/30.470, top1% 0.34)   layerwise nmax2 30.435  nmax3 30.396   (23s)
+  q=24  sampled 25.482 (halves 25.492/25.472, top1% 0.13)   layerwise nmax2 25.597  nmax3 25.483   (27s)
+## m=509 D=17 c=2 g=6 E=4: first-use 45.47
+  q= 4  sampled 41.910 (halves 41.926/41.894, top1% 0.26)   layerwise nmax2 41.822  nmax3 41.812   (17s)
+  q=16  sampled 36.136 (halves 36.138/36.133, top1% 0.23)   layerwise nmax2 36.161  nmax3 36.062   (25s)
+
+=================== results-published/val3.txt (1092 bytes) ===================
+per-edge m 509 D 11 {2: (35.38, 'sampled', 35.481), 8: (30.396, 'sampled', 30.488), 24: (25.483, 'sampled', 25.461)}
+per-edge m 131 D 11 {8: (23.054, 'sampled', 23.185), 16: (19.459, 'sampled', 19.562), 32: (14.866, 'sampled', 15.091)}
+per-edge m 509 D 17 {4: (41.812, 'sampled', 41.903), 16: (36.062, 'sampled', 36.135)}
+## shared chains m=509 D=11 c=4 g=6 E=6
+  q= 2  sampled 35.427 (halves 35.415/35.439)   layerwise nmax2 35.348  nmax3 35.348   (9s)
+  q= 8  sampled 30.361 (halves 30.374/30.348)   layerwise nmax2 30.299  nmax3 30.262   (23s)
+  q=24  sampled 25.159 (halves 25.169/25.150)   layerwise nmax2 25.191  nmax3 25.090   (27s)
+## shared chains m=509 D=17 c=2 g=6 E=4
+  q= 4  sampled 41.834 (halves 41.862/41.806)   layerwise nmax2 41.745  nmax3 41.735   (16s)
+  q=16  sampled 35.875 (halves 35.878/35.872)   layerwise nmax2 35.828  nmax3 35.736   (24s)
+## shared chains m=131 D=11 c=2 g=4 E=3
+  q= 8  sampled 22.905 (halves 22.891/22.918)   layerwise nmax2 22.679  nmax3 22.600   (19s)
+  q=32  sampled 13.545 (halves 13.545/13.545)   layerwise nmax2 10.776  nmax3 10.674   (23s)
+
+=================== results-published/val4.txt (952 bytes) ===================
+## shared chains, tripling offsets, m=509 D=11 c=4 g=6 E=6
+  q= 2  sampled 35.452 (halves 35.431/35.474)   layerwise 35.348   (9s)
+  q= 8  sampled 30.360 (halves 30.346/30.375)   layerwise 30.262   (23s)
+  q=24  sampled 25.223 (halves 25.215/25.232)   layerwise 25.090   (26s)
+## shared chains, x5 offsets, m=509 D=11 c=4 g=6 E=6
+  q= 2  sampled 35.430 (halves 35.395/35.466)   layerwise 35.348   (9s)
+  q= 8  sampled 30.369 (halves 30.367/30.371)   layerwise 30.262   (22s)
+  q=24  sampled 25.227 (halves 25.235/25.219)   layerwise 25.090   (26s)
+## shared chains, tripling offsets, m=509 D=17 c=2 g=6 E=4
+  q= 4  sampled 41.835 (halves 41.832/41.838)   layerwise 41.735   (16s)
+  q=16  sampled 35.859 (halves 35.839/35.880)   layerwise 35.736   (24s)
+## shared chains, x5 offsets, m=509 D=17 c=2 g=6 E=4
+  q= 4  sampled 41.811 (halves 41.805/41.817)   layerwise 41.735   (15s)
+  q=16  sampled 35.867 (halves 35.853/35.882)   layerwise 35.736   (23s)
+
+=================== results-published/val5.txt (397 bytes) ===================
+per-edge regression [35.38, 30.396, 25.483] expect [35.38, 30.396, 25.483]
+shared regression   [35.348, 30.262, 25.09] expect [35.348, 30.262, 25.09]
+## shared chains, halving offsets [1, 255, 382, 191, 350]
+  q= 2 sampled 35.427 (halves 35.415/35.439)  layerwise 35.348
+  q= 8 sampled 30.361 (halves 30.374/30.348)  layerwise 30.262
+  q=24 sampled 25.159 (halves 25.169/25.150)  layerwise 25.090
+
+=================== results-published/val6.txt (325 bytes) ===================
+## width 2029, 11 layers, one chain per node
+  q= 8  halving 34.738 (halves 34.740/34.736, top1% 0.32, 46s)   doubling 34.408 (halves 34.406/34.411, top1% 0.39, 45s)   layerwise 34.738
+  q=32  halving 29.969 (halves 29.971/29.966, top1% 0.18, 69s)   doubling 29.417 (halves 29.414/29.420, top1% 0.20, 66s)   layerwise 30.006
+
+=================== results-published/val_exact.txt (3416 bytes) ===================
+order of 2 mod 131: 130  mod 509: 508
+## m=131 D=11 c=2 g=4 E=3: first-use 30.03
+  q= 1  sampled 30.033 (halves 30.033/30.033, top1% 0.01)   layerwise nmax2 30.031  nmax3 30.031   (28s)
+  q= 2  sampled 28.284 (halves 28.282/28.286, top1% 0.14)   layerwise nmax2 28.208  nmax3 28.208   (41s)
+  q= 4  sampled 26.055 (halves 26.049/26.061, top1% 0.16)   layerwise nmax2 25.950  nmax3 25.924   (69s)
+  q= 8  sampled 23.186 (halves 23.184/23.188, top1% 0.13)   layerwise nmax2 23.143  nmax3 23.054   (115s)
+  q=16  sampled 19.563 (halves 19.563/19.564, top1% 0.08)   layerwise nmax2 19.650  nmax3 19.459   (196s)
+  q=32  sampled 15.097 (halves 15.097/15.098, top1% 0.04)   layerwise nmax2 15.159  nmax3 14.866   (399s)
+## m=509 D=11 c=2 g=4 E=3: first-use 31.99
+  q= 1  sampled 31.992 (halves 31.992/31.992, top1% 0.01)   layerwise nmax2 31.991  nmax3 31.991   (17s)
+  q= 2  sampled 30.767 (halves 30.767/30.767, top1% 0.10)   layerwise nmax2 30.761  nmax3 30.761   (31s)
+  q= 4  sampled 29.346 (halves 29.346/29.346, top1% 0.12)   layerwise nmax2 29.341  nmax3 29.338   (57s)
+  q= 8  sampled 27.611 (halves 27.613/27.610, top1% 0.12)   layerwise nmax2 27.621  nmax3 27.604   (111s)
+  q=16  sampled 25.415 (halves 25.414/25.416, top1% 0.11)   layerwise nmax2 25.471  nmax3 25.421   (218s)
+  q=32  sampled 22.599 (halves 22.600/22.598, top1% 0.07)   layerwise nmax2 22.761  nmax3 22.645   (417s)
+## m=509 D=11 c=4 g=6 E=6: first-use 37.46
+  q= 1  sampled 37.461 (halves 37.461/37.461, top1% 0.01)   layerwise nmax2 37.460  nmax3 37.460   (16s)
+  q= 2  sampled 35.455 (halves 35.445/35.465, top1% 0.35)   layerwise nmax2 35.380  nmax3 35.380   (31s)
+  q= 4  sampled 33.137 (halves 33.131/33.143, top1% 0.41)   layerwise nmax2 33.049  nmax3 33.037   (58s)
+  q= 8  sampled 30.486 (halves 30.489/30.483, top1% 0.34)   layerwise nmax2 30.435  nmax3 30.396   (119s)
+  q=16  sampled 27.444 (halves 27.446/27.443, top1% 0.20)   layerwise nmax2 27.494  nmax3 27.414   (230s)
+  q=32  sampled 23.978 (halves 23.976/23.979, top1% 0.10)   layerwise nmax2 24.157  nmax3 24.014   (484s)
+## m=509 D=17 c=4 g=6 E=6: first-use 52.20
+  q= 1  sampled 52.196 (halves 52.196/52.196, top1% 0.01)   layerwise nmax2 52.194  nmax3 52.194   (13s)
+  q= 2  sampled 49.668 (halves 49.638/49.698, top1% 0.44)   layerwise nmax2 49.402  nmax3 49.402   (24s)
+  q= 4  sampled 46.614 (halves 46.667/46.562, top1% 0.58)   layerwise nmax2 46.357  nmax3 46.330   (48s)
+  q= 8  sampled 43.077 (halves 43.109/43.045, top1% 0.56)   layerwise nmax2 42.921  nmax3 42.848   (90s)
+  q=16  sampled 38.965 (halves 38.953/38.977, top1% 0.40)   layerwise nmax2 38.996  nmax3 38.856   (178s)
+  q=32  sampled 34.239 (halves 34.236/34.241, top1% 0.20)   layerwise nmax2 34.461  nmax3 34.223   (361s)
+## m=131 D=17 c=1 g=6 E=2: first-use 35.75
+  q= 1  sampled 35.754 (halves 35.754/35.754, top1% 0.01)   layerwise nmax2 35.752  nmax3 35.752   (14s)
+  q= 2  sampled 34.046 (halves 34.044/34.049, top1% 0.10)   layerwise nmax2 33.991  nmax3 33.991   (23s)
+  q= 4  sampled 31.813 (halves 31.814/31.813, top1% 0.12)   layerwise nmax2 31.729  nmax3 31.707   (40s)
+  q= 8  sampled 28.814 (halves 28.812/28.816, top1% 0.10)   layerwise nmax2 28.780  nmax3 28.690   (75s)
+  q=16  sampled 24.803 (halves 24.804/24.802, top1% 0.07)   layerwise nmax2 24.926  nmax3 24.704   (251s)
+  q=32  sampled 19.525 (halves 19.524/19.526, top1% 0.04)   layerwise nmax2 19.705  nmax3 19.318   (353s)
+
+=================== results-published/validate.txt (652 bytes) ===================
+128s security bits @2^64: 133.75
+PORS+FP 128s coarse bits: 134.8
+BIP {'size': 5776, 'kg': 292351, 'sg': 1707229, 'sv': 1578, 'sv_worst': 2792, 'cpb': 0.2731994459833795, 'cpb_worst': 0.48337950138504154} bits 130.238
+128s size 7856
+octopus tau(mmax=135): [0.00036553805359980276] secs 0.03
+hypertree zc=0 matches repo
+F+C repo 5332 1614908 1428  mine 5332 1614908 1428
+w 16 zc 0 S 240 attempts 66
+w 16 zc 1 S 233 attempts 1035
+w 16 zc 2 S 225 attempts 16285
+w 16 zc 3 S 218 attempts 256266
+w 256 zc 0 S 2040 attempts 749
+w 256 zc 1 S 1913 attempts 185528
+w 256 zc 2 S 1785 attempts 45917984
+w 256 zc 3 S 1658 attempts 11336967929
+big octopus secs 0.04
+
