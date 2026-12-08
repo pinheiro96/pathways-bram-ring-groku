@@ -1,0 +1,13 @@
+Measured on this box: OpenSSL 3.5.9 SLH-DSA-SHA2-128s sign median 0.267 s over 15 runs (min 0.261, max 0.315), verify 0.289 ms; Intel Xeon (KVM), SHA-NI present.
+BlockstreamResearch/SPHINCS-Parameters b84af7a model: SLH-DSA-SHA2-128s signing = 2,218,200 SHA-256 compressions -> 0.1204 us per compression.
+
+ESTIMATES (scale measured/published time by model compression counts; assume equal cost per compression):
+set                         sign compr.  x draft laptop-class s          Jade Plus  Trezor Safe 3/5/7 Ledger Nano gen5/s+      BitBox02 Nova
+SHRINCS draft stateless       1,707,229    1.000          0.205             43.3 s             53.5 s             95.0 s             78.4 s
+BGS-CC 1x                     1,657,174    0.971          0.199             42.0 s             51.9 s             92.2 s             76.1 s
+Ring 1x (nmax=2)              1,682,902    0.986          0.203             42.7 s             52.7 s             93.6 s             77.3 s
+Ring 1x (nmax=3)              1,702,437    0.997          0.205             43.2 s             53.3 s             94.7 s             78.2 s
+Ring 8x                      13,435,055    7.870          1.617            340.6 s            420.6 s            747.4 s            617.0 s
+
+Hardware-wallet base: Blockstream, 'Are hardware wallets ready to produce post-quantum signatures?' (2026-08-19), SigGen 'SPHINCS+ 2^40 (5776 B)' = SHRINCS stateless-type set: Jade Plus 43.28 s, Trezor 53.45 s, Ledger 94.98 s, BitBox02 Nova 78.4 s, cold mode, 100 runs avg.
+Caveats: estimates, not measurements of these schemes; the ring/BGS-CC are not implemented as signers in that study; retry counts vary per signature; optimized SHA-256 changes absolute times.

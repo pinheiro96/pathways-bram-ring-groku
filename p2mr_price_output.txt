@@ -1,0 +1,10 @@
+P2TR key-path 1-in 2-out: 616 WU = 154 vB; 6493 spends per 4 MWU block
+set                         sig B tree        WU     vB  x P2TR spends/4MWU % P2TR cap sig elem <=6000 B headroom   fee 2  fee 10  fee 50
+SHRINCS draft stateless      5777 2-leaf    6418   1605   10.42         623       9.60     5778     True      222   3,210  16,050  80,250
+BGS-CC 1x                    3605 2-leaf    4246   1062    6.89         942      14.51     3606     True     2394   2,124  10,620  53,100
+Ring 1x                      3429 2-leaf    4070   1018    6.61         982      15.14     3430     True     2570   2,036  10,180  50,900
+Ring 8x                      2561 2-leaf    3202    801    5.20        1249      19.24     2562     True     3438   1,602   8,010  40,050
+SHRINCS draft stateless      5777 8-leaf    6482   1621   10.52         617       9.50     5778     True      222   3,242  16,210  81,050
+BGS-CC 1x                    3605 8-leaf    4310   1078    7.00         928      14.29     3606     True     2394   2,156  10,780  53,900
+Ring 1x                      3429 8-leaf    4134   1034    6.71         967      14.90     3430     True     2570   2,068  10,340  51,700
+Ring 8x                      2561 8-leaf    3266    817    5.30        1224      18.86     2562     True     3438   1,634   8,170  40,850
