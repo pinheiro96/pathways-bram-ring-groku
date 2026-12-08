@@ -1,0 +1,1 @@
+{"openssl":"OpenSSL 3.5.9 29 Sep 2026","alg":"SLH-DSA-SHA2-128s","runs":15,"sig_len":7856,"sign_s_median":0.267,"sign_s_min":0.261,"sign_s_max":0.315,"verify_ms_median":0.289}
